@@ -1,4 +1,4 @@
-First thing, ensure you have [node.js](https://nodejs.org/) v6+ installed. Colyseus uses some modern JavaScript features which are not available in previous Node.js versions.
+First thing, ensure you have [Node.js](https://nodejs.org/) v6.0.0+ installed. Colyseus uses some modern JavaScript features which are not available in previous Node.js versions.
 
 ## Getting started
 
