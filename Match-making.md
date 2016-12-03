@@ -2,7 +2,7 @@ Colyseus right now provides the simplest match-making system you'd expect.
 
 ![Match-making Diagram](http://www.gliffy.com/go/publish/image/10069321/L.png)
 
-As you've seen in [registering rooms](registering-rooms) section, you can register as many room handlers as you want, possibly having custom options when initializing them.
+As you've seen in [room handlers](Room-handlers) section, you can register as many room handlers as you want, possibly having custom options when initializing them.
 
 The server will always try to instantiate a new room in case the client couldn't join in any of the existing rooms.
 
