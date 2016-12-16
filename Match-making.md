@@ -6,7 +6,7 @@ As you've seen in [room handlers](Room-handlers) section, you can register as ma
 
 The server will always try to instantiate a new room in case the client couldn't join in any of the existing rooms.
 
-Each room you register on the server may implement the `(bool) requestJoin(options)` method, which will receive the join request options from the client. This method may accept or not the new client is joining in, by returning a boolean value.
+Each room you register on the server may implement the `requestJoin(options: any): bool` method, which will receive the join request options from the client. This method may accept or not the new client is joining in, by returning a boolean value.
 
 **Example**: Allowing only 10 clients to connect on ChatRoom
 
