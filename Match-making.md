@@ -1,6 +1,6 @@
 Colyseus right now provides the simplest match-making system you'd expect.
 
-![Match-making Diagram](http://www.gliffy.com/go/publish/image/10069321/L.png)
+![Match-making Diagram](https://www.gliffy.com/go/publish/10069321)
 
 As you've seen in [room handlers](Room-handlers) section, you can register as many room handlers as you want, possibly having custom options when initializing them.
 
