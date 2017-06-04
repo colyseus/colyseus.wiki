@@ -18,3 +18,5 @@ npm start
 ...
 Listening on http://localhost:3553
 ```
+
+### New to multiplayer concepts? [Read this](https://github.com/gamestdio/colyseus/wiki/New-to-multiplayer-game-development%3F).
