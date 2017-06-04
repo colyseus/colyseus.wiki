@@ -1,6 +1,6 @@
 The core value of Colyseus is to make multiplayer game development simpler and accessible. 
 
-Making multiplayer games is usually tricky because your **gameplay** must take the server delay into account. It's the art of faking something that has already happened is actually happening as the player sees and plays the game.
+Making multiplayer games is usually tricky because your **gameplay** must take the multiple delays into account (the other clients sending data to the server, and the server sending data back to all clients). It's the art of faking something that has already happened is actually happening as the current player sees and plays the game.
 
 ### Authoritative game server
 
