@@ -4,7 +4,7 @@ Making multiplayer games is usually tricky because your **gameplay** must take t
 
 ### Authoritative game server
 
-Colyseus is an authoritative server. This means mostly every action from the client should be validated on the server first, and then sent back to the clients. 
+Colyseus is an authoritative server. This means mostly every action from the client should be validated on the server first, and then sent back to the clients. The server should take care of all data involved in your game, such as positioning, speeds, collisions, etc.
 
 ## FAQ
 
