@@ -1,4 +1,4 @@
-## Room API (v0.5.0)
+## Room API (v0.5.x)
 
 ### Abstract methods
 
