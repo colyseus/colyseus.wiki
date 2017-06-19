@@ -13,6 +13,9 @@ Room handlers should implement these methods.
 
 ### Public properties
 
+- `patchRate` - Frequency to send the room state to connected clients. (in milliseconds)
+- `maxClients` - Maximum number of clients allowed to connect into the room.
+- `autoDispose` - Dispose and remove the room handler when the last client disconnects (default: true)
 - `clock` - A [`ClockTimer`](https://github.com/gamestdio/clock-timer.js) instance
 - `clients` - Array of connected clients
 - `timeline` - A [`Timeline`](https://github.com/gamestdio/timeframe) instance (see `useTimeline`)
