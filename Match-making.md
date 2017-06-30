@@ -1,19 +1,66 @@
-Colyseus right now provides the simplest match-making system you'd expect.
-
-![Match-making Diagram](https://www.gliffy.com/go/publish/10069321)
-
 As you've seen in [room handlers](Room-handlers) section, you can register as many room handlers as you want, possibly having custom options when initializing them.
 
 The server will always try to instantiate a new room in case the client couldn't join in any of the existing rooms.
 
-Each room you register on the server may implement the `requestJoin(options: any): bool` method, which will receive the join request options from the client. This method may accept or not the new client is joining in, by returning a boolean value.
+Each room you register on the server should implement the `requestJoin(options: any): bool | number` method, which will receive the join request options from the client. The match-making service will call the `requestJoin` method in all available rooms to determine which one he should connect.
 
-**Example**: Allowing only 10 clients to connect on ChatRoom
+### Maximum number of clients
 
-```javascript
-class ChatRoom extends Room {
-  requestJoin(options) {
-    return this.clients.length < 10;
+If the only metric you want to use to allow new clients into your room is the number of clients already connected to it, you can simply use the `maxClients` property. No need to implement the `requestJoin` method.
+
+```typescript
+class MyRoomHandler extends Room {
+  // maximum of 10 clients allowed on this room.
+  maxClients = 10;
+}
+```
+
+### The `requestJoin` method
+
+The simplest usage of `requestJoin` is by returning `true` or `false` to determine if the user request will be accepted.
+
+On the example below, we're combining two features: Initializing the room with custom options (`onInit (options)`) 
+to set the `"map"` property, and making the rooms allow connections only when the same `"map"` is provided by the client upon connection.
+
+```typescript
+class MapRoomHandler extends Room {
+  // maximum of 10 clients allowed on this room.
+  maxClients = 10;
+
+  map: string;
+
+  onInit (options: any) {
+    this.map = options.map;
+
+    // ...
+    // you would initialize the "map" here from the filesystem, database, or somewhere else.
+    // ...
+  }
+
+  requestJoin (options: any) {
+    return (options.map === this.map);
+  }
+}
+
+// Registering the room handler with options
+gameServer.register("map_room_handler", MapRoomHandler, { map: "forest" });
+gameServer.register("map_room_handler", MapRoomHandler, { map: "mountains" });
+gameServer.register("map_room_handler", MapRoomHandler, { map: "cavern" });
+```
+
+### Ranked matches
+
+As an alternative to returning `true` or `false` on `requestJoin`, you can provide a number between `0` and `1`. The match-making service will select the highest number for a new user to connect.
+
+On this example, we're prioritizing rooms with the fewer number of clients. You can write your own logic to calculate the average skill level of your user, for example.
+
+```typescript
+class MyRoomHandler extends Room {
+  // maximum of 10 clients allowed on this room.
+  maxClients = 10;
+
+  requestJoin (options: any) {
+    return 1 - (this.clients.length / 10);
   }
 }
 ```
