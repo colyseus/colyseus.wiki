@@ -1,9 +1,24 @@
-Each room holds its own state. The server automatically broadcasts the changes (patched state) to all connected clients in a configurable interval.
+The room handlers are stateful in Colyseus. Each room holds its own state. The server automatically broadcasts the changes (patched state) to all connected clients in a configurable interval.
 
 **Room state diagram:**
 
-![Room State Diagram](http://www.gliffy.com/go/publish/image/10069469/L.png)
-
+```
+              room.send({ action: "left" })                             
+                                                                        
+                           |                                            
+      +------------+       |       +-----------------------------------+
++-----| Client #1  --------|       |  Room handler #1                  |
+|     +------------+       |       |                                   |
+|     +------------+       |       |  onMessage (client, data) {       |
+|------ Client #2  |       --------+    if (data.action === "left") {  |
+|     +------------+               |      // update the room state     |
+|     +------------+               |    }                              |
+|------ Client #3  |               |  }                                |
+|     +------------+               +-----------------------------------+
+|                                                    |                  
+|        patch state broadcast (binary diff)         |                  
+|----------------------------------------------------+
+```
 
 There are two ways of dealing with the room state: using plain JavaScript objects, or having a state handler class.
 
