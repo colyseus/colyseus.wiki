@@ -46,22 +46,6 @@ class ChatRoom extends Room {
 }
 ```
 
-## Appling patch state
-
-At the client-side, on this example, a patch of the room state is sent every 1 second, if something changed since last patch.
-
-The patch state broadcasted by the server follows JSON Patch structure ([RFC 6902](http://tools.ietf.org/html/rfc6902)), which looks like this:
-
-```javascript
-[
-  {
-    "op":"add",
-    "path":"/messages/1",
-    "value":"VyX6zAHse: New message comming!"
-  }
-]
-```
-
 ## State Handler Class
 
 The state handler class allows you to have private state variables while explicitly exposing public ones. Only what is exposed through `toJSON` method will be sent to all connected clients.
@@ -87,6 +71,10 @@ class StateHandler {
     this.players[ client.id ] = {}
   }
 
+  removePlayer (client) {
+    delete this.players[ client.id 
+  }
+
   toJSON () {
     return {
       map: this.map
@@ -98,7 +86,7 @@ class StateHandler {
 module.exports = StateHandler
 ```
 
-On this example the `StateHandler` create a `MapBuilder` instance, which would be responsible for creating the map data. It expose some methods to be called from the parent `Room` instance, such as `addPlayer` and `restart`. Note that the `MapBuilder` instance is not exposed through `toJSON` method, which means it's only for internal usage and shouldn't be public.
+On this example, the `StateHandler` create a `MapBuilder` instance, which would be responsible for creating the map data. It exposes some methods to be called from the parent `Room` instance, such as `addPlayer` and `restart`. Note that the `MapBuilder` instance is not exposed through `toJSON` method, which means it's only for internal use and shouldn't be public.
 
 To use this `StateHandler` class in a `Room` instance it would look like this:
 
@@ -107,7 +95,6 @@ var Room = require('colyseus').Room
 var StateHandler = require('./StateHandler')
 
 class MapRoom extends Room {
-
   constructor (options) {
     super(options)
 
@@ -125,12 +112,17 @@ class MapRoom extends Room {
     // add player instance to room state
     this.state.addPlayer(client)
   }
+
+  onLeave (client) {
+    // add player instance to room state
+    this.state.removePlayer(client)
+  }
 }
 
 module.exports = MapRoom
 ```
 
-What makes this approach powerful is the ability to have nested instances that responds to `toJSON` method. This allows you to create an internal structure that mutates itself, calling methods from each other back and forth. Let's use `Player` as an example:
+What makes this approach powerful is the ability to have nested instances that respond to `toJSON` method. This allows you to create an internal structure that mutates itself, calling methods from each other back and forth. Let's use `Player` as an example:
 
 ```JavaScript
 class Player {
