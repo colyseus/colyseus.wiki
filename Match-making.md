@@ -43,9 +43,9 @@ class MapRoomHandler extends Room {
 }
 
 // Registering the room handler with options
-gameServer.register("map_room_handler", MapRoomHandler, { map: "forest" });
-gameServer.register("map_room_handler", MapRoomHandler, { map: "mountains" });
-gameServer.register("map_room_handler", MapRoomHandler, { map: "cavern" });
+gameServer.register("forest", MapRoomHandler, { map: "forest" });
+gameServer.register("mountains", MapRoomHandler, { map: "mountains" });
+gameServer.register("cavern", MapRoomHandler, { map: "cavern" });
 ```
 
 ### Ranked matches
