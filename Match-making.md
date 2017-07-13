@@ -48,6 +48,15 @@ gameServer.register("mountains", MapRoomHandler, { map: "mountains" });
 gameServer.register("cavern", MapRoomHandler, { map: "cavern" });
 ```
 
+In the client-side ([colyseus.js](https://github.com/gamestdio/colyseus.js)), you'd request to join one of the registered handlers. Example:
+
+```typescript
+import { Client } from "colyseus.js"
+let client = new Client("ws://localhost:2657");
+let room = client.join("forest");
+room.onJoin.add(() => console.log("joined successfully!"));
+```
+
 ### Ranked matches
 
 As an alternative to returning `true` or `false` on `requestJoin`, you can provide a number between `0` and `1`. The match-making service will select the highest number for a new user to connect.
