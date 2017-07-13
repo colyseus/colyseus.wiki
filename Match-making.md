@@ -48,7 +48,9 @@ gameServer.register("mountains", MapRoomHandler, { map: "mountains" });
 gameServer.register("cavern", MapRoomHandler, { map: "cavern" });
 ```
 
-In the client-side ([colyseus.js](https://github.com/gamestdio/colyseus.js)), you'd request to join one of the registered handlers. Example:
+In the client-side ([colyseus.js](https://github.com/gamestdio/colyseus.js)), you'd request to join one of the registered handlers. 
+
+**Example:**
 
 ```typescript
 import { Client } from "colyseus.js"
