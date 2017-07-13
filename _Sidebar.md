@@ -1,5 +1,5 @@
 - [[:house: Home|Home]]
-- [:globe_with_meridians: Website](http://www.gamestdio.com/colyseus)
+- [:globe_with_meridians: Website](http://gamestd.io/colyseus)
 - [:moneybag: Support the project](https://opencollective.com/colyseus)
 
 **Version 0.6.0**
