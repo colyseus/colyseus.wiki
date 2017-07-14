@@ -2,21 +2,20 @@ First thing, ensure you have [Node.js](https://nodejs.org/) v6.0.0+ installed. C
 
 ## Getting started
 
-The simplest way to start a new project is cloning this [template](https://github.com/endel/colyseus-starter) and install its dependencies.
+See some examples in action by cloning the [examples](https://github.com/gamestdio/colyseus-examples) project and running it locally.
 
 ```
-git clone https://github.com/endel/colyseus-starter.git
-cd colyseus-starter
+git clone https://github.com/gamestdio/colyseus-examples.git
+cd colyseus-examples
 npm install
 ```
 
-To run the server, simply run `npm start`. The server listen on port 3553 by
-default.
+To run the http + websocket server, run `npm start`.
 
 ```
 npm start
 ...
-Listening on http://localhost:3553
+Listening on http://localhost:2657
 ```
 
 ### New to multiplayer concepts? [Read this](https://github.com/gamestdio/colyseus/wiki/New-to-multiplayer-game-development%3F).
