@@ -7,4 +7,7 @@
 - [[Room API|Room-API]]
     - [[Custom room handlers|Room-handlers]]
     - [[State handling|Room-state]]
-- [[Roadmap for future versions|Roadmap]]
+
+**Other**
+- [[Deployment|Deployment]]
+- [[Roadmap for new versions|Roadmap]]
