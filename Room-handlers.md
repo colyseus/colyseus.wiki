@@ -1,6 +1,6 @@
 You can register as many custom room handlers as you want on the server.
 
-When creating a room class, you'll need to implement its basic API in order to change its state to deal with your game, such as:
+When creating a room class, you'll need to implement its [basic API](Room-API) in order to change its state to deal with your game, such as:
 
 - `requestJoin (options)`
 - `onJoin (client, options)`
@@ -11,8 +11,9 @@ When creating a room class, you'll need to implement its basic API in order to c
 var Room = require('colyseus').Room
 
 class ChatRoom extends Room {
-  constructor(options) {
-    super(options)
+
+  onInit (options) {
+    // initialize room
   }
 
   onJoin (client, options) {
