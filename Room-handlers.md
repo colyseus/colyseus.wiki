@@ -52,7 +52,7 @@ In this example, we're going to limit the maximum clients allowed on rooms calle
 class ChatRoom extends Room {
   // ...
   requestJoin(options) {
-    return this.clients.length < this.options.maxClients;
+    return this.clients.length < options.maxClients;
   }
   // ...
 }
