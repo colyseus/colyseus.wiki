@@ -7,6 +7,7 @@
 - [[Room API|Room-API]]
     - [[Custom room handlers|Room-handlers]]
     - [[State handling|Room-state]]
+    - [[Patch handling|Patch-handling]]
 
 **Other**
 - [[Deployment|Deployment]]
