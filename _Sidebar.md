@@ -8,6 +8,7 @@
     - [[Custom room handlers|Room-handlers]]
     - [[State handling|Room-state]]
     - [[Patch handling|Patch-handling]]
+- [[Debugging|Debugging]]
 
 **Other**
 - [[Deployment|Deployment]]
