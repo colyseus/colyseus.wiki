@@ -1,6 +1,10 @@
 The server provides some debug messages that you can enable individually per category, by setting the `DEBUG` environment variable.
 
-To enable all logs, you can run your server using `DEBUG=colyseus:* node server.js`
+To enable all logs, you can run your server using:
+
+```
+DEBUG=colyseus:* node server.js
+```
 
 ### `colyseus:patch`
 
