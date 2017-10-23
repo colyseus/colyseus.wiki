@@ -32,16 +32,19 @@ class ChatRoom extends Room {
 module.exports = ChatRoom
 ```
 
-Considering you have a `colyseus.Server` instance in your `index.js` file ([as in the starter project example](https://github.com/endel/colyseus-starter)), you'll need to specify a unique identifier for each room handler you register.
+## Registering the room handler
+
+Considering you have a `colyseus.Server` or `colyseus.ClusterServer` instance in your `index.js` file ([as in the example project](https://github.com/gamestdio/colyseus-examples/blob/master/index.ts)), you'll need to specify a unique identifier for your room handler upon registration.
 
 ```javascript
-gameServer.register('chat_room', ChatRoom)
+gameServer.register('chat', ChatRoom);
 ```
 
-Note that you're able to register the same room class multiple tiles, using different unique identifiers. The third parameter of `register` is used to for custom constructor options, allowing you to make the room have a different behaviour, based on these options.
+You can register the same room class multiple times, by using different identifiers. Use the third argument to set custom `onInit()` options.
 
 ```javascript
-gameServer.register('chat_room_with_more_players', ChatRoom, {
+gameServer.register('chat', ChatRoom);
+gameServer.register('chat_with_more_players', ChatRoom, {
   maxClients: 20
 })
 ```
@@ -50,6 +53,10 @@ In this example, we're going to limit the maximum clients allowed on rooms calle
 
 ```javascript
 class ChatRoom extends Room {
+  onInit (options) {
+    this.options = options;
+  }
+
   // ...
   requestJoin(options) {
     return this.clients.length < this.options.maxClients;
@@ -58,4 +65,31 @@ class ChatRoom extends Room {
 }
 ```
 
-If not implemented, `requestJoin(options)` will always return `true`.
+## Listening to room events outside the room scope
+
+You can listen to room events per registered room handler, outside the room scope, by listening to these events:
+
+- `"create"` - when room has been created
+- `"dispose"` - when room has been disposed
+- `"join"` - when a client join the room
+- `"leave"` - when a client leave the room
+
+**Example:**
+
+```typescript
+gameServer.register("chat", ChatRoom).
+  on("create", (room) => {
+    console.log("room created:", room.roomId)
+  }).
+  on("dispose", (room) => {
+    console.log("room disposed:", room.roomId)
+  }).
+  on("join", (room, client) => {
+    console.log(client.id, "joined", room.roomId)
+  }).
+  on("leave", (room, client) => {
+    console.log(client.id, "left", room.roomId)
+  });
+```
+
+**Note:** It's completely discouraged to use these methods to manipulate room state. Implement the [abstract methods](Room-API#abstract-methods) in your room class instead.
