@@ -6,7 +6,7 @@
 **Version 0.5.x**
 - [[Match making|Match-making]]
 - [[Room API|Room-API]]
-    - [[Custom room handlers|Room-handlers]]
+    - [[Registering room handlers|Room-handlers]]
     - [[State handling|Room-state]]
     - [[Patch handling|Patch-handling]]
 - [[Debugging|Debugging]]
