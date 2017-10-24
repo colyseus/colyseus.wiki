@@ -1,5 +1,3 @@
-> THIS IS A DRAFT DOCUMENT
-
 - [Deploying on Heroku](#heroku)
 - [Deploying on Zeit Now](#zeit-now)
 - [Deploying on Nginx (recommended)](#nginx-recommended)
