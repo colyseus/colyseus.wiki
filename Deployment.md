@@ -1,5 +1,27 @@
 > THIS IS A DRAFT DOCUMENT
 
+- [Deploying on Heroku](#heroku)
+- [Deploying on Zeit Now](#zeit-now)
+- [Deploying on Nginx (recommended)](#nginx-recommended)
+
+## Heroku
+
+You can deploy the [colyseus-examples](https://github.com/gamestdio/colyseus-examples) project on Heroku by gitting this button: 
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/gamestdio/colyseus-examples)
+
+**Note:** You can't use the `ClusterServer` under Heroku's free tier. Only `Server` works on free tier, which doesn't use multiple processes.
+
+## Zeit Now
+
+You can deploy the [colyseus-examples](https://github.com/gamestdio/colyseus-examples) project on Zeit Now by gitting this button: 
+
+[![Deploy to now](https://deploy.now.sh/static/button.svg)](https://deploy.now.sh/?repo=https://github.com/gamestdio/colyseus-examples)
+
+**Note:** You can't use the `ClusterServer` under Zeit Now's free tier. Only `Server` works on free tier, which doesn't use multiple processes.
+
+## Nginx (recommended)
+
 It's recommended to use `forever` and `nginx` in your production environment.
 
 ### Forever
