@@ -48,91 +48,82 @@ class ChatRoom extends Room {
 
 ## State Handler Class
 
-The state handler class allows you to have private state variables while explicitly exposing public ones. Only what is exposed through `toJSON` method will be sent to all connected clients.
+Even though you can use plain objects to define the state directly in the room handler, the recommended way is to define your own data structures for it, and methods to manipulate the state inside these data structures.
 
-Here's the a simple example of a state handler class:
+You can use the `@nosync` decorator to define data that won't be synched with the clients (non-enumerable).
 
-```javascript
-// StateHandler.js
+```typescript
+import { nosync, EntityMap } from "colyseus";
 
-class StateHandler {
+export class StateHandler {
+  players: any = {};
+
+  @nosync mapBuilder =  new MapBuilder();
 
   constructor () {
-    this.players = {}
-    this.mapBuilder = new MapBuilder()
-    this.map = this.mapBuilder.build()
+    this.players = {};
+    this.map = this.mapBuilder.build();
   }
 
   restart () {
-    this.map = this.mapBuilder.build()
+    this.map = this.mapBuilder.build();
   }
 
   addPlayer (client) {
-    this.players[ client.id ] = {}
+    this.players[ client.id ] = {};
   }
 
   removePlayer (client) {
-    delete this.players[ client.id 
-  }
-
-  toJSON () {
-    return {
-      map: this.map
-      players: this.players
-    };
+    delete this.players[ client.id ];
   }
 
 }
-module.exports = StateHandler
 ```
 
-On this example, the `StateHandler` create a `MapBuilder` instance, which would be responsible for creating the map data. It exposes some methods to be called from the parent `Room` instance, such as `addPlayer` and `restart`. Note that the `MapBuilder` instance is not exposed through `toJSON` method, which means it's only for internal use and shouldn't be public.
+On this example, the `StateHandler` creates a `MapBuilder` instance (that won't be visible in the client-side), which would be responsible for creating the map data. It exposes some methods to be called from the parent `Room` instance, such as `addPlayer` and `restart`.
 
 To use this `StateHandler` class in a `Room` instance it would look like this:
 
-```javascript
-var Room = require('colyseus').Room
-var StateHandler = require('./StateHandler')
+```typescript
+import { Room } from "colyseus"
+import { StateHandler } from "./StateHandler";
 
-class MapRoom extends Room {
-  constructor (options) {
-    super(options)
+export class MapRoom extends Room<StateHandler> {
+  onInit (options) {
 
     // sync state every 50ms
-    this.setPatchRate( 1000 / 20 )
+    this.setPatchRate( 1000 / 20 );
 
     // initialize StateHandler
-    this.setState( new StateHandler() )
+    this.setState( new StateHandler() );
 
     // reset the state every 3 minutes
-    setInterval(() => this.state.restart(), 1000 * 60 * 3)
+    setInterval(() => this.state.restart(), 1000 * 60 * 3);
   }
 
   onJoin (client) {
     // add player instance to room state
-    this.state.addPlayer(client)
+    this.state.addPlayer(client);
   }
 
   onLeave (client) {
     // add player instance to room state
-    this.state.removePlayer(client)
+    this.state.removePlayer(client);
   }
 }
-
-module.exports = MapRoom
 ```
 
-What makes this approach powerful is the ability to have nested instances that respond to `toJSON` method. This allows you to create an internal structure that mutates itself, calling methods from each other back and forth. Let's use `Player` as an example:
+You can go on and define more data structures for any kind of object you need. Let's define the `Player` now.
 
-```JavaScript
-class Player {
+```typescript
+export class Player {
+  life: number = 50;
+  maxLife: number = 50;
+  damage: number = 9;
+
   constructor () {
-    this.life = 50
-    this.maxLife = 50
-    this.damage = 9
-
     // recovers a life a little every 2 seconds
-    setInterval(this.recoverLife.bind(this), 2000)
+    setInterval(() => this.recoverLife(), 2000);
   }
 
   recoverLife () {
@@ -144,27 +135,30 @@ class Player {
   takeDamage (otherPlayer) {
     this.life -= otherPlayer.damage
   }
-
-  toJSON () {
-    return {
-      life: this.life
-    }
-  }
 }
-module.exports = Player
 ```
 
-Having defined the `Player` class, you'd instantiate it rather than using plain objects in the `addPlayer` method:
+Having defined the `Player` class, you'd instantiate it rather than using plain objects in the `StateHandler#addPlayer` method:
 
-```javascript
-// StateHandler.js
+```typescript
+// StateHandler.ts
 // ...
   addPlayer (client) {
-    this.players[ client.id ] = new Player()
+    this.players[ client.id ] = new Player();
   }
 // ...
 ```
 
-**View more:**
+### `toJSON` will be deprecated
 
-- [TANX state handler](https://github.com/endel/tanx/blob/master/modules/state.js)
+Previously, you could define a `toJSON` method on your data structures. This approach is now discouraged and will be completely removed. It affects the performance heavily.
+
+If you need to use `toJSON`, you can start the server with `USE_TO_JSON` environment variable:
+
+```
+USE_TO_JSON=true node server.js
+...
+DEPRECATION WARNING: toJSON() support will be completely removed in next versions.
+```
+
+You should use non-enumerable properties instead of defining the `toJSON` method. (using `@nosync` decorator in your private fields)
