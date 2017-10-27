@@ -161,4 +161,4 @@ USE_TO_JSON=true node server.js
 DEPRECATION WARNING: toJSON() support will be completely removed in next versions.
 ```
 
-You should use non-enumerable properties instead of defining the `toJSON` method. (using `@nosync` decorator in your private fields)
+You should use non-enumerable properties instead of defining the `toJSON` method. (using `@nosync` decorator in your private fields or [`Object.defineProperty`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty#Enumerable_attribute))
