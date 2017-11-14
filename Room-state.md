@@ -148,17 +148,3 @@ Having defined the `Player` class, you'd instantiate it rather than using plain 
   }
 // ...
 ```
-
-### `toJSON` will be deprecated
-
-Previously, you could define a `toJSON` method on your data structures. This approach is now discouraged and will be completely removed. It affects the performance heavily.
-
-If you need to use `toJSON`, you can start the server with `USE_TO_JSON` environment variable:
-
-```
-USE_TO_JSON=true node server.js
-...
-DEPRECATION WARNING: toJSON() support will be completely removed in next versions.
-```
-
-You should use non-enumerable properties instead of defining the `toJSON` method. (using `@nosync` decorator in your private fields or [`Object.defineProperty`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty#Enumerable_attribute))
