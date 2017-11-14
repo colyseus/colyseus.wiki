@@ -2,9 +2,9 @@ You may implement the `Room#verifyClient(client, options)` method to authenticat
 
 When requesting to join a room, that's the order of methods which will be called in your room handler:
 
-- `requestJoin` - checks if a room is available for new clients to join
+- `requestJoin` - should check if a room is available for new clients
 - `verifyClient (client, options)` - should validate the client based on the options provided (i.e. auth token)
-- `onJoin (client, options)` - should initialize the newly connected client into your game.
+- `onJoin (client, options)` - should initialize the newly connected client into your room's state.
 
 This page explains how to use `verifyClient`.
 
