@@ -9,6 +9,7 @@
     - [[Room handlers|Room-handlers]]
     - [[State handling|Room-state]]
     - [[Patch handling|Patch-handling]]
+- [[Authentication|Authentication]]
 - [[Debugging|Debugging]]
 
 **Other**
