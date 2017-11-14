@@ -3,7 +3,7 @@
 - [:speech_balloon: Forum](http://discuss.colyseus.io/)
 - [:moneybag: Support the project](https://www.patreon.com/endel)
 
-**Version 0.5.x**
+**Version 0.8.x**
 - [[Match making|Match-making]]
 - [[Room API|Room-API]]
     - [[Room handlers|Room-handlers]]
