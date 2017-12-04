@@ -1,5 +1,3 @@
-> THIS IS A DRAFT DOCUMENT
-
 ## Clustered Environment
 
 
