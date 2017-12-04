@@ -14,4 +14,5 @@
 
 **Other**
 - [[Deployment|Deployment]]
+- [[Architecture|Architecture]]
 - [[Roadmap for new versions|Roadmap]]
