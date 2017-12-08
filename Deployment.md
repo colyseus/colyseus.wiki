@@ -82,5 +82,3 @@ server {
     }
 }
 ```
-
-More info: https://www.sitepoint.com/configuring-nginx-ssl-node-js/
