@@ -59,6 +59,8 @@ server {
 
 ### Nginx configuration with SSL
 
+It's recommended to acquire your certificate from [LetsEncrypt](https://letsencrypt.org).
+
 ```
 server {
     listen 80;
