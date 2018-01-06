@@ -1,3 +1,8 @@
+- [Log messages](#debug-messages)
+- [Inspector (`--inspect` flag)](#inspector)
+
+## Debug messages
+
 The server provides some debug messages that you can enable individually per category, by setting the `DEBUG` environment variable.
 
 To enable all logs, you can run your server using:
@@ -46,3 +51,10 @@ colyseus:matchmaking requesting CREATE_ROOM +54s
 colyseus:matchmaking spawning 'chat' on worker 77218 +52s
 colyseus:matchmaking disposing 'chat' on worker 77218 +2s
 ```
+
+## Inspector
+
+To be able to use the [built-in inspector from Node.js](https://nodejs.org/en/docs/inspector/)
+you'll need to use the [`Server`](https://github.com/gamestdio/colyseus/blob/master/usage/Server.ts) class, which doesn't use inter-process communication. 
+
+For production, `ClusterServer` is recommended, though.
