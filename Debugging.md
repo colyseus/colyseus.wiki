@@ -1,4 +1,4 @@
-- [Log messages](#debug-messages)
+- [Debug messages](#debug-messages)
 - [Inspector (`--inspect` flag)](#inspector)
 
 ## Debug messages
