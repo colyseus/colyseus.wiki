@@ -10,6 +10,7 @@
     - [[State handling|Room-state]]
     - [[Patch handling|Patch-handling]]
 - [[Authentication|Authentication]]
+- [[Graceful shutdown|Graceful-shutdown]]
 - [[Debugging|Debugging]]
 
 **Other**
