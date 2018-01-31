@@ -1,1 +1,0 @@
-### Moved to http://colyseus.io/docs/
