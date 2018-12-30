@@ -1,5 +1,3 @@
-## Roadmap
-
 - Extract matchmaking to its own repo/service ([#176](https://github.com/colyseus/colyseus/issues/176#issuecomment-449371515))
 - Support serialization methods other than Fossil's Delta algorithm. ([#58](https://github.com/gamestdio/colyseus/issues/58))
 - Support for splitting and filtering views ([#59](https://github.com/gamestdio/colyseus/issues/59))
