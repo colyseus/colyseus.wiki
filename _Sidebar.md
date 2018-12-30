@@ -1,4 +1,5 @@
-- [:globe_with_meridians: Website](http://colyseus.io)
 - [:book: Documentation](http://colyseus.io/docs)
+- [:speech_balloon: Chat / Discord](https://discord.gg/RY8rRS7)
 - [:speech_balloon: Forum](http://discuss.colyseus.io/)
 - [:moneybag: Support the project](https://www.patreon.com/endel)
+- [:globe_with_meridians: Website](http://colyseus.io)
