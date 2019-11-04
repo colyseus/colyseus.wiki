@@ -1,5 +1,5 @@
 - Support complex matchmaking queries ([#259](https://github.com/colyseus/colyseus/issues/259), [#263](https://github.com/colyseus/colyseus/issues/263))
-- Allow limiting the number of rooms each process can handle
+- Allow limiting the number of rooms each process can handle ([#155](https://github.com/colyseus/colyseus/issues/155))
   - Spawn new rooms on processes with the fewer number of rooms created (more CPU available)
 - Support for splitting and filtering views ([#59](https://github.com/colyseus/colyseus/issues/59))
 - Support transport layers other than WebSocket ([#48](https://github.com/colyseus/colyseus/issues/48))
