@@ -1,0 +1,81 @@
+**Sponsors**
+- BubbleboxGames
+- TypeRush
+- tobspr
+
+**Generous backers:**
+- Pavel Leonov
+- Soatok Dreamseeker
+- Adrian Lotta
+- Kevin Hayes
+- Mobile Brain
+- Wenish
+
+**Backers:**
+- Jacob Freeland
+- Dillon Hemphill
+- Dawid Wysokiński
+- lurkshark
+- terra1203
+- Pablo Estornut
+- Benjamin Lucidarme
+- Stephen Rebelo
+- Vincent Chabrette
+- Aymeric Chauvin
+- Ell Tee
+- dstrawberrygirl
+- Sergey On Line
+- Vitaliy Rotari
+- Paul Sawaya
+- Brian Peiris
+- Dr. Brian Burton
+- Jake Cattrall
+- firetto
+- Carlos Quintero
+- Kirill
+- Emy
+- Eric Hasnoname
+- Matt Greene
+- Thomas Summerall
+- Joshua Jebadurai
+- Patryk Tyszko
+- Hooman Niktafar
+- Mikal Dev
+- Pranjal Raihan
+- Eric McDaniel
+- Atish  Abhang
+- Scott
+- Damian Alberto Pastorini
+- Halil Bilgin
+- Rick Porter
+- DIGI
+- James Jacoby
+- Phil
+- Abdulrahman Salman Almutairi
+- tobi4s1337
+- MaRui
+- Endre Johnsen
+- LeeSeHeon
+- Ian Mayo
+- enriqueto
+- gotti
+- Worph
+- Kyle Kemp
+- João Mosmann
+- zhangguozhi
+- Brian Hay
+- Hugh Bayer
+- Jop Wielens
+- Marcelo Filho
+- Plaid World
+- Oyed
+- Nikita Borisov
+- Benjamin Stanley
+- Marcelo de Assis
+- Stephen Gose
+- Eric Hoaglin
+- Nick
+- dcwilson303
+- Toto Electro
+- Noah
+- Mohamad Qaddura
