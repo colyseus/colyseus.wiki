@@ -10,6 +10,7 @@ Entries are alphabetically sorted.
 | -- | -- | -- | -- |
 | Bloxdhop | https://bloxdhop.io/ | [@MCArth](https://github.com/MCArth/) | 2021 |
 | Brawl Ball | https://brawlball.io/ | [@endel](https://github.com/endel) | 2021 |
+| Fantasio | https://fantasio.space | [@nvtem](https://github.com/nvtem) | 2021 |
 | GunFight.io | https://gunfight.io/ | [@TinyDobbins](https://github.com/TinyDobbins) | 2017 |
 | Laserbots | https://laserbots.io/ | scarybanana | 2020 |
 | Make it Meme | https://makeitmeme.com/ | Sandrogo | 2021 |
