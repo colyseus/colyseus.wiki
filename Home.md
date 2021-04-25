@@ -1,5 +1,3 @@
-Welcome to the colyseus wiki!
-
 ## Made with Colyseus
 
 ### Web Games
