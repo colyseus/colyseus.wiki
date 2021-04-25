@@ -14,5 +14,6 @@ Entries are alphabetically sorted.
 | Laserbots | https://laserbots.io/ | scarybanana | 2020 |
 | Make it Meme | https://makeitmeme.com/ | Sandrogo | 2021 |
 | Mazmorra | https://mazmorra.io/ | [@endel](https://github.com/endel) | 2019 |
+| Raft Wars Multiplayer | https://raftwars.io/ | [Bubblebox Games](https://www.bubblebox.com/) | 2019 |
 | Wizard Wars Online | https://wizardwars.online/ | [@LukeWood](https://github.com/LukeWood) | 2020 |
 
