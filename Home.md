@@ -8,7 +8,7 @@ Entries are alphabetically sorted.
 
 | Name | URL | Author | Release year |
 | -- | -- | -- | -- |
-| Bloxdhop | https://bloxdhop.io/ | [@MCArth](https://github.com/MCArth/) | 2020 |
+| Bloxdhop | https://bloxdhop.io/ | [@MCArth](https://github.com/MCArth/) | 2021 |
 | Brawl Ball | https://brawlball.io/ | [@endel](https://github.com/endel) | 2021 |
 | GunFight.io | https://gunfight.io/ | [@TinyDobbins](https://github.com/TinyDobbins) | 2017 |
 | Laserbots | https://laserbots.io/ | scarybanana | 2020 |
