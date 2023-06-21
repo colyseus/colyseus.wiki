@@ -7,10 +7,10 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 ## Colyseus Framework
 
 - `@colyseus/schema`: introduce a “data ownership” model; deprecate filters
-- `@colyseus/schema`: improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr)(https://github.com/kriszyp/msgpackr))
+- `@colyseus/schema`: improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr)
 - `@colyseus/schema`: improve/fix synching arrays ([see example](https://github.com/orgs/colyseus/discussions/589))
-- deprecate schema-encoded **messages** (this feature [was added](https://github.com/colyseus/colyseus/issues/315)(https://github.com/colyseus/colyseus/issues/315) because Unity once lacked typed messages)
-- add request/response methods to rooms ([[requested by dengzhaofun](https://github.com/colyseus/colyseus/issues/331)](https://github.com/colyseus/colyseus/issues/331))
+- deprecate schema-encoded **messages** (this feature [was added](https://github.com/colyseus/colyseus/issues/315) because Unity once lacked typed messages)
+- add request/response methods to rooms ([requested by dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
 - wild idea: support RPC calls via schema instances [? elaborate]
 - matchmaking: introduce a new “queue” type
     - a queue would keep more clients than needed to start a match;
@@ -18,7 +18,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
     - reserve seat for selected clients and redirect them to the new created room
 - database + user auth system.
 - support [experimental WebTransport](https://github.com/fails-components/webtransport) transport option
-- fork and support a Godot SDK https://github.com/gsioteam/godot-colyseus
+- fork and support a Godot SDK ([gsioteam/godot-colyseus](https://github.com/gsioteam/godot-colyseus))
 
 ## Colyseus Cloud
 
