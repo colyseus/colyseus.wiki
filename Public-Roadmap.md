@@ -1,6 +1,6 @@
 _This page has a list of features and improvements for both Colyseus (Multiplayer Framework) and Colyseus Cloud (paid managed infrastructure/hosting)_
 
-- There is no public timeline 
+- Timeline is open
 - The order of items may not reflect their priority or importance
 - Feel free to discuss any of these items either on [Discord](http://chat.colyseus.io/) or [GitHub Discussions](https://github.com/orgs/colyseus/discussions)
 
