@@ -7,7 +7,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 ## Colyseus Framework
 
 - `@colyseus/schema`: introduce a “data ownership” model; deprecate filters
-- `@colyseus/schema`: improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr)
+- `@colyseus/schema`: improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr))
 - `@colyseus/schema`: improve/fix synching arrays ([see example](https://github.com/orgs/colyseus/discussions/589))
 - deprecate schema-encoded **messages** (this feature [was added](https://github.com/colyseus/colyseus/issues/315) because Unity once lacked typed messages)
 - add request/response methods to rooms ([requested by dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
