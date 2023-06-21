@@ -13,9 +13,9 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 - add request/response methods to rooms ([requested by dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
 - wild idea: support RPC calls via schema instances [? elaborate]
 - matchmaking: introduce a new “queue” type
-    - a queue would keep more clients than needed to start a match;
-    - user to specifies logic that combines clients into a new room
-    - reserve seat for selected clients and redirect them to the new created room
+    - a queue would keep more clients than needed before starting a match;
+    - user specifies logic that combines clients into a new room
+    - reserve seat for selected clients and redirect them to the newly created room
 - database + user auth system.
 - support [experimental WebTransport](https://github.com/fails-components/webtransport) transport option
 - fork and support a Godot SDK ([gsioteam/godot-colyseus](https://github.com/gsioteam/godot-colyseus))
