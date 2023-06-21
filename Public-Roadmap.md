@@ -31,6 +31,6 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
     - Number of rooms spawned
 - No downtime deployments (need 2+ instances per region)
 - Improve progressbar of bandwidth usage (monthly)
-- Support subscribing to add-ons on the application:
+- Support subscribing to add-ons per application:
     - Database (small, medium, large)
     - Object Storage (aka S3)
