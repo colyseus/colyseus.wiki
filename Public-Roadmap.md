@@ -24,11 +24,6 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 
 - Allow horizontal scalability + load balancer
     - Allow to increase/decrease the number of instances
-- Allow seeing graphs by the hour: (kept for 7 days)
-    - CPU Usage
-    - Memory usage
-    - CCU
-    - Number of rooms spawned
 - No downtime deployments (need 2+ instances per region)
 - Improve progressbar of bandwidth usage (monthly)
 - Support subscribing to add-ons per application:
