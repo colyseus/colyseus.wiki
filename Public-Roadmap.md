@@ -24,6 +24,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 
 ## Colyseus Cloud
 
+- Allow client SDK to auto-select region based on lowest ping
 - Allow horizontal scalability + load balancer
     - Allow to increase/decrease the number of instances
 - No downtime deployments (need 2+ instances per region)
