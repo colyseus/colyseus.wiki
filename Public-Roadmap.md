@@ -8,8 +8,9 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 
 - Improvements on the state synchronization structures (`@colyseus/schema`): 
   - introduce a “data ownership” model; deprecate filters
-  - improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr))
   - improve/fix synching arrays ([see example](https://github.com/orgs/colyseus/discussions/589))
+  - research/experiment how to improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr))
+  - research/experiment better memory usage - similar to how entity-component systems handle memory
 - database + user auth system. ([#594](https://github.com/colyseus/colyseus/issues/594))
 - add request/response methods to rooms ([requested by @dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
 - matchmaking: introduce a new “queue” type
