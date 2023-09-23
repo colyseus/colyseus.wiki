@@ -8,7 +8,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 
 - Improvements on the state synchronization structures (`@colyseus/schema`): 
   - introduce a “data ownership” model; deprecate filters
-  - improve/fix synching arrays ([discussions#589](https://github.com/orgs/colyseus/discussions/589), [colyseus/schema#152](https://github.com/colyseus/schema/issues/152), [colyseus/schema#108](https://github.com/colyseus/schema/issues/108), [colyseus/schema#94](https://github.com/colyseus/schema/issues/94))
+  - improve/fix synching arrays ([discussions#589](https://github.com/orgs/colyseus/discussions/589), [colyseus/schema#152](https://github.com/colyseus/schema/issues/152), [colyseus/schema#108](https://github.com/colyseus/schema/issues/108), [colyseus/schema#94](https://github.com/colyseus/schema/issues/94), [colyseus/schema#101](https://github.com/colyseus/schema/issues/101#issuecomment-764663202))
   - research/experiment how to improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr))
   - research/experiment better memory usage - similar to how entity-component systems handle memory
   - fix callbacks when reusing instances ([colyseus/schema#151](https://github.com/colyseus/schema/issues/151))
