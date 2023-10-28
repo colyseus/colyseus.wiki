@@ -31,7 +31,6 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
     - Allow automatic scaling up/down
 - No downtime deployments (need 2+ instances per region)
 - Allow client SDK to auto-select region based on lowest ping
-- Improve progress bar of bandwidth usage (monthly)
 - Support subscribing to add-ons per application:
     - Database (small, medium, large)
     - Object Storage (aka S3)
