@@ -6,13 +6,13 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 
 ## Colyseus Framework
 
+- ~database~ ([paused until 2025](https://github.com/colyseus/colyseus/issues/594#issuecomment-1881050527)) + ~user auth system~ (introduced in [0.15.15](https://github.com/colyseus/colyseus/releases/tag/0.15.15), [see docs](https://docs.colyseus.io/authentication/module/)).
 - Improvements on the state synchronization structures (`@colyseus/schema`): 
   - introduce a “data ownership” model; deprecate filters
   - improve/fix synching arrays ([#641](https://github.com/colyseus/colyseus/issues/641))
   - research/experiment how to improve encoding speed (try to use a similar approach as [msgpackr](https://github.com/kriszyp/msgpackr))
   - research/experiment better memory usage - similar to how entity-component systems handle memory
   - fix callbacks when reusing instances ([colyseus/schema#151](https://github.com/colyseus/schema/issues/151))
-- database + user auth system. ([#594](https://github.com/colyseus/colyseus/issues/594))
 - add request/response methods to rooms ([requested by @dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
 - matchmaking: introduce a new “queue” type
     - a queue would keep more clients than needed before starting a match;
