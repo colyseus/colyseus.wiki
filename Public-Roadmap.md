@@ -14,6 +14,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
   - research/experiment better memory usage - similar to how entity-component systems handle memory
   - fix callbacks when reusing instances ([colyseus/schema#151](https://github.com/colyseus/schema/issues/151))
 - add request/response methods to rooms ([requested by @dengzhaofun](https://github.com/colyseus/colyseus/issues/331))
+- client input validation (`onMessage` in the server)
 - matchmaking: introduce a new “queue” type
     - a queue would keep more clients than needed before starting a match;
     - user specifies logic that combines clients into a new room
