@@ -25,6 +25,7 @@ _This page has a list of features and improvements for both Colyseus (Multiplaye
 - wild idea: support RPC calls via schema instances [? elaborate]
 - deprecate schema-encoded **messages** (this feature [was added](https://github.com/colyseus/colyseus/issues/315) because Unity once lacked typed messages)
 - provide a SQL driver as alternative to `@colyseus/redis-driver` (must support SQLite + PostgreSQL, possibly on top of Kysely)
+- allow "full stack" TypeScript types for room messages and room types (like trpc)
 
 ## Colyseus Cloud
 
